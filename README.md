@@ -245,7 +245,6 @@ The feature layer contains both inspection_status (the custom field defined in t
 ## 🔗 Related Portfolio Products
 
 - [Telephone Pole Inspection Map (public)](https://aeceomnis.maps.arcgis.com/home/item.html?id=be251510f0b04dfbbf18b07cbe111f1d)
-- [AGOL Public Gallery](https://aeceomnis.maps.arcgis.com/home/gallery.html)
 - [ESRI GIS Master Workflow](https://github.com/Austin-AECEomnis/ESRI-GIS-Master-Workflow)
 - [CampMystic Flood Change Detection](https://github.com/Austin-AECEomnis/CampMystic-FloodChangeDetection)
 - [StoryMap](https://arcg.is/0bGXv02)
